@@ -1,9 +1,13 @@
 # F26-Group-A wiki Page
 
 ## Team Meetings:
-Mondays - 5:30pm -> 6:15pm
+Monday - 5:30pm -> 6:15pm
 
-Fridays - 3:00pm -> 4:00pm
+Wednesday - 6:45 -> 7:00
+
+Thursday - 6:45 -> 7:00
+
+Friday - 3:00pm -> 4:00pm
 
 ## Team Expectations
 - Expectation of timeliness of replies: 
