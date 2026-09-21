@@ -3,9 +3,9 @@
 ## Team Meetings:
 Monday - 5:30pm -> 6:15pm
 
-Wednesday - 6:45 -> 7:00
+Wednesday - 6:45pm -> 7:00pm
 
-Thursday - 6:45 -> 7:00
+Thursday - 6:45pm -> 7:00pm
 
 Friday - 3:00pm -> 4:00pm
 
