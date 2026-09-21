@@ -10,9 +10,10 @@ Fridays - 3:00pm -> 4:00pm
 Reponses are expected at the beginning of the day (Morning) in the case of someone asking a question late at night. Responses are also expected by the end of the day (Night).
 
 - @everyone?
-
+Should be only used if absolutely necessary, other than that individual roles (Dev, Designer, Project Manager) should be used. 
 
 - How should asking questions work?
+A question channel will be present where you are able to ask a question and mention/ping someone who can help.
 
 
 
