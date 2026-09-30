@@ -1,24 +1,26 @@
 # F26-Group-A wiki Page
 
 ## Team Meetings:
-Monday - 5:30pm -> 6:15pm
 
-Wednesday - 6:45pm -> 7:00pm
+| Day       | Time              | Meeting Type             |
+|-----------|-------------------|--------------------------|
+| Monday    | 5:30 PM – 6:15 PM | Task Management Meeting  |
+| Wednesday | 6:45 PM – 7:00 PM | Sprint Review Meeting    |
+| Thursday  | 6:45 PM – 7:00 PM | Sprint Review Meeting    |
+| Friday    | 3:00 PM – 4:00 PM | Co-Working Time          |
 
-Thursday - 6:45pm -> 7:00pm
 
-Friday - 3:00pm -> 4:00pm
 
 ## Team Expectations
 - Expectation of timeliness of replies: 
-Reponses are expected at the beginning of the day (Morning) in the case of someone asking a question late at night. Responses are also expected by the end of the day (Night).
+Responses are expected at the beginning of the day (Morning) in the case of someone asking a question late at night. Responses are also expected by the end of the day (Night).
 
 - When should @everyone be used?
-Should be only used if absolutely necessary, other than that individual roles (Dev, Designer, Project Manager) should be used. 
+Should be used only if necessary, other than that individual roles (Dev, Designer, Project Manager) should be used. 
 
 - How should asking questions work?
 A question channel will be present where you are able to ask a question and mention/ping someone who can help.
-
+Whoever is mentioned is responsible for responding as soon as they can. 
 
 
 
