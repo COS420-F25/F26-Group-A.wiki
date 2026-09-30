@@ -16,11 +16,13 @@
 Responses are expected at the beginning of the day (Morning) in the case of someone asking a question late at night. Responses are also expected by the end of the day (Night).
 
 - When should @everyone be used?
-Should be used only if necessary, other than that individual roles (Dev, Designer, Project Manager) should be used. 
+Use it only when necessary; otherwise, use the individual roles (Dev, Designer, Project Manager). 
 
 - How should asking questions work?
-A question channel will be present where you are able to ask a question and mention/ping someone who can help.
+A question channel will be available where you can ask a question and mention/ping someone who can help.
 Whoever is mentioned is responsible for responding as soon as they can. 
+
+- Our sprint standup meetings are held asynchronously on our Discord server.
 
 
 
