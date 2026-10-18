@@ -1,4 +1,4 @@
-1. To create an issue, first go onto the github Repository in the issue tab, Hyperlink [here]([https://github.com/COS420-F25/F26-Group-A/issues](https://github.com/COS420-F25/F26-Group-A/issues))
+1. To create an issue, first go onto the github Repository in the issue tab, Hyperlink [here](https://github.com/COS420-F25/F26-Group-A/issues)
 
 2. Select to create a new issue
 
