@@ -24,6 +24,28 @@ Whoever is mentioned is responsible for responding as soon as they can.
 
 - Our sprint standup meetings are held asynchronously on our Discord server.
 
+## Running the Project
+
+`git clone https://github.com/COS420-F25/F26-Group-A.git`: Clones the repository and all its code
+`npm install`: Installs dependencies
+`npm run dev`:Starts local dev server at `https://localhost:4321`
+
+All Astro Commands 
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npm run astro -- --help` | Get help using the Astro CLI                     |
 
 
-
+If you do not have NodeJS Installed you will need to install it:
+* Debian: `sudo apt install npm nodejs` 
+* Fedora: `sudo dnf install npm`
+* Arch: `sudo pacman -S npm` 
+Exact Specifics may vary depending on your OS, Check [NPM docs](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm?ref=meilisearch-blog) for more specifics
