@@ -49,3 +49,16 @@ If you do not have NodeJS Installed you will need to install it:
 * Fedora: `sudo dnf install npm`
 * Arch: `sudo pacman -S npm` 
 Exact Specifics may vary depending on your OS, Check [NPM docs](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm?ref=meilisearch-blog) for more specifics
+
+## QC Procedure 
+
+#### QC Request Preparation 
+The *task owner* will do *ALL* the following:
+
+- Write a comment on what work has been completed in 1-2 Sentences. Also ping the Quality Checker so they know the task is ready. (EX. @user1, task is ready for QC.)
+
+- Make sure the task description has the grading rubric/requirements so the Quality Checker can compare. Add it if not.
+
+- Move the issue on the [Kanban Board](https://github.com/orgs/COS420-F25/projects/21/views/1) to "*Quality Checking*"
+
+- Ping the QC in the Discord/CollaborAITE letting them know the task is ready (Ex. "@user67, [Task/document name here] is ready for QC")
