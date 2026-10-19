@@ -53,7 +53,9 @@ Exact Specifics may vary depending on your OS, Check [NPM docs](https://docs.npm
 ## QC Procedure 
 
 #### Quality Check Request Preparation 
-The **task owner** will do **ALL** the following:
+All Quality check requests are due 72 hours before the Deliverable deadline. This will provide enough time for changes to be added. 
+
+The **task owner** will do **ALL** of the following:
 
 - Write a comment on what work has been completed in 1-2 Sentences. Also ping the Quality Checker so they know the task is ready. (EX. @user1, task is ready for QC.)
 
