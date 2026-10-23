@@ -6,7 +6,7 @@ To keep the project on schedule to be finished by the time the course ends we ha
 
 - October 14th: Deliverable 1, Sprint Kickoff, make ground level architectural decisions (what frameworks and libraries we are both familiar with and are able to use), Initialize our codebase, and begin delegating tasks within github
 
-- October 26th: Deliverable 2
+- October 26th: Deliverable 2, Refine Deliverable 1, Implement Firebase login system, Continue SRS Document
 
 - November 9th: Deliverable 3
 
