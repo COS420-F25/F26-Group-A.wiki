@@ -53,7 +53,7 @@ Exact Specifics may vary depending on your OS, Check [NPM docs](https://docs.npm
 ## QC Procedure 
 
 #### Quality Check Request Preparation 
-All Quality check requests are due 96 hours (4 Days) before the Deliverable deadline. This will provide enough time for the QC to check work and any revisions/changes to be implemented
+All Quality check requests are due **96 hours (4 Days)** before the Deliverable deadline. This will provide enough time for the QC to check work and any revisions/changes to be implemented
 
 The **task owner** will do **ALL** of the following:
 
