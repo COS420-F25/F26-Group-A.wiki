@@ -63,7 +63,7 @@ The **task owner** will do **ALL** of the following:
 
 - Move the issue on the [Kanban Board](https://github.com/orgs/COS420-F25/projects/21/views/1) to "**Quality Checking**"
 
-- Ping the QC in the Discord/CollaborAITE letting them know the task is ready (Ex. "@user67, [Task/document name here] is ready for QC")
+- Ping the QC in the Discord/CollaborAITE letting them know the task is ready (Ex. "@user67, [Task/GitHub Issue Number] is ready for QC")
 
 #### Giving Feedback/Completing a Quality Check
 For Quality Checkers to complete a QC request they must complete the following:
