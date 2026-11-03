@@ -71,3 +71,22 @@ For Quality Checkers to complete a QC request they must complete the following:
 - Give feedback by leaving comments on google docs or a comment on the pull requests and merges
 
 - Ping the __task owner__ in the comments of their task and the Discord/CollaborAITE (EX. "@taskowner, feedback has been given")
+
+
+## Meeting Summaries
+
+A running log of all Scrum and Task Management meeting notes. Each entry links to the full summary.
+
+### Task Management Meetings (Mondays)
+
+| Date | Summary |
+|------|---------|
+| Oct 26, 2026 | [Summary](https://zoom.us/user/meeting/summary#/detail?meetingId=urogNJdJSaiH6ZDTdtJMdQ%3D%3D) |
+| Nov 2, 2026 | [Summary](https://hub.zoom.us/doc/l7vXt2zFSZmDCvrrl-LjRQ?from=hub&skipCheck=1) |
+
+### Co-Working Time (Fridays)
+
+| Date | Summary |
+|------|---------|
+| Oct 23, 2026 | [Summary](https://hub.zoom.us/doc/tgXkoS01S7Gn2gW-kzxnjw?from=hub&skipCheck=1) |
+| Oct 30, 2026 | [Summary](https://zoom.us/user/meeting/summary#/detail?meetingId=pfV65bE3Q5eScWyASQe9LA%3D%3D) |
