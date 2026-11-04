@@ -70,6 +70,8 @@ For Quality Checkers to complete a QC request they must complete the following:
 
 - Give feedback by leaving comments on google docs or a comment on the pull requests and merges
 
+- Move the issue over to the lane with completion percentage to reflect how much rework is needed to reach QC again.
+
 - Ping the __task owner__ in the comments of their task and the Discord/CollaborAITE (EX. "@taskowner, feedback has been given")
 
 
