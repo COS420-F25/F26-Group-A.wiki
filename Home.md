@@ -57,6 +57,8 @@ All Quality check requests are due **96 hours (4 Days)** before the Deliverable 
 
 The **task owner** will do **ALL** of the following:
 
+- Make sure there is no merge conflicts among the Dev Team when making a Pull Request
+
 - Write a comment on what work has been completed in 1-2 Sentences. Also ping the Quality Checker so they know the task is ready. (EX. @user1, task is ready for QC.)
 
 - Make sure the task description has the grading rubric/requirements so the Quality Checker can compare. Add it if not.
